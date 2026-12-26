@@ -1,0 +1,4 @@
+mcp==1.30.0
+Pillow==13.0.0
+regex==2026.12.25
+pymobiledevice3==11.84.0

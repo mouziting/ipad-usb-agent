@@ -1,0 +1,7 @@
+{
+  "steps": [
+    {"action": "snapshot"},
+    {"action": "assert", "role": "button"}
+  ],
+  "return": "compact"
+}

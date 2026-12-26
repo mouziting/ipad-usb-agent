@@ -1,0 +1,16 @@
+/work/
+**/__pycache__/
+*.py[cod]
+*.log
+*.png
+*.jpg
+*.bin
+*.exe
+*.zip
+.env*
+.venv/
+target.txt
+*.plist
+*.pem
+*.key
+*.p12
